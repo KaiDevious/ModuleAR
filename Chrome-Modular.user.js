@@ -1,6 +1,6 @@
 // ==UserScript==
-// @name         Chrome Modular
-// @namespace    https://github.com/KaiDevious/Chrome-Modular
+// @name         ModulAR
+// @namespace    https://github.com/KaiDevious/ModuleAR
 // @version      0.3.0
 // @description  Modular Chrome webpage enhancements with the ModuleAR search module.
 // @author       KaiDevious
@@ -16,14 +16,10 @@
 // ==/UserScript==
 
 (() => {
-  'use strict';
-
-  // Userscripts can modify webpages, not Chrome's native toolbar, tab strip,
-  // menus, or chrome:// pages. The store in this version is a curated local
-  // catalogue; it does not execute remote code.
+  'use strict';.
 
   const VERSION = '0.3.0';
-  const STORAGE_KEY = 'chrome-modular-settings';
+  const STORAGE'modular';
   const CATALOG = [
     { id: 'moduleAR', name: 'ModuleAR Search', description: 'Search the web from inside Chrome Modular, with results displayed in its own panel.', category: 'Search', defaultInstalled: true, defaultEnabled: true, apply: () => {} },
     { id: 'darkPage', name: 'Page Dark Mode', description: 'Apply an approximate dark theme to the current website.', category: 'Appearance', defaultInstalled: true, defaultEnabled: false,
